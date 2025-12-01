@@ -1,0 +1,7 @@
+{
+  "name": "GlobalScholar",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

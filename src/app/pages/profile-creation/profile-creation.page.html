@@ -1,0 +1,149 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Crear Perfil</ion-title>
+  </ion-toolbar>
+  <ion-progressbar [value]="progress"></ion-progressbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <!-- Step 1: Personal Info -->
+  <div *ngIf="currentStep === 1" class="step-container">
+    <h2>Información Personal</h2>
+    <p>Cuéntanos sobre ti</p>
+
+    <ion-item>
+      <ion-label position="floating">Nombre Completo</ion-label>
+      <ion-input [(ngModel)]="fullName" type="text" placeholder="Tu nombre"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Fecha de Nacimiento</ion-label>
+      <ion-input [(ngModel)]="birthDate" type="date"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Nacionalidad</ion-label>
+      <ion-input [(ngModel)]="nationality" type="text" placeholder="País de origen"></ion-input>
+    </ion-item>
+  </div>
+
+  <!-- Step 2: Academic Info -->
+  <div *ngIf="currentStep === 2" class="step-container">
+    <h2>Información Académica</h2>
+    <p>Detalles de tu educación</p>
+
+    <ion-item>
+      <ion-label>Nivel Educativo</ion-label>
+      <ion-select [(ngModel)]="educationLevel" interface="popover">
+        <ion-select-option *ngFor="let level of educationLevels" [value]="level.value">
+          {{ level.label }}
+        </ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Área de Estudio</ion-label>
+      <ion-select [(ngModel)]="studyArea" interface="popover">
+        <ion-select-option *ngFor="let area of studyAreas" [value]="area.value">
+          {{ area.label }}
+        </ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Escala de Calificación</ion-label>
+      <ion-select [(ngModel)]="gpaScale" interface="popover">
+        <ion-select-option *ngFor="let scale of gpaScales" [value]="scale.value">
+          {{ scale.label }}
+        </ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Promedio</ion-label>
+      <ion-input [(ngModel)]="gpa" type="number" placeholder="Tu promedio"></ion-input>
+    </ion-item>
+  </div>
+
+  <!-- Step 3: Languages -->
+  <div *ngIf="currentStep === 3" class="step-container">
+    <h2>Idiomas</h2>
+    <p>¿Qué idiomas dominas?</p>
+
+    <ion-item>
+      <ion-label>Idioma</ion-label>
+      <ion-select [(ngModel)]="selectedLanguage" interface="popover">
+        <ion-select-option *ngFor="let lang of commonLanguages" [value]="lang">
+          {{ lang }}
+        </ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Nivel</ion-label>
+      <ion-select [(ngModel)]="selectedLevel" interface="popover">
+        <ion-select-option *ngFor="let level of languageLevels" [value]="level.value">
+          {{ level.label }}
+        </ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-button expand="block" (click)="addLanguage()" [disabled]="!selectedLanguage">
+      Agregar Idioma
+    </ion-button>
+
+    <div class="languages-list" *ngIf="languages.length > 0">
+      <ion-chip *ngFor="let lang of languages" color="primary">
+        {{ lang.name }} - {{ lang.level }}
+        <ion-icon name="close-circle" (click)="removeLanguage(lang)"></ion-icon>
+      </ion-chip>
+    </div>
+  </div>
+
+  <!-- Step 4: Summary -->
+  <div *ngIf="currentStep === 4" class="step-container">
+    <h2>Resumen</h2>
+    <p>Revisa tu información</p>
+
+    <ion-card>
+      <ion-card-content>
+        <h3>Personal</h3>
+        <p><strong>Nombre:</strong> {{ fullName }}</p>
+        <p><strong>Fecha de Nacimiento:</strong> {{ birthDate }}</p>
+        <p><strong>Nacionalidad:</strong> {{ nationality }}</p>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card>
+      <ion-card-content>
+        <h3>Académico</h3>
+        <p><strong>Nivel:</strong> {{ educationLevel }}</p>
+        <p><strong>Área:</strong> {{ studyArea }}</p>
+        <p><strong>Promedio:</strong> {{ gpa }} ({{ gpaScale }})</p>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card *ngIf="languages.length > 0">
+      <ion-card-content>
+        <h3>Idiomas</h3>
+        <ion-chip *ngFor="let lang of languages" color="primary">
+          {{ lang.name }} - {{ lang.level }}
+        </ion-chip>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>
+
+<ion-toolbar class="bottom-toolbar">
+  <ion-button slot="start" fill="outline" (click)="prevStep()" *ngIf="currentStep > 1">
+    Anterior
+  </ion-button>
+  
+  <ion-button slot="end" (click)="nextStep()" *ngIf="currentStep < totalSteps" [disabled]="!canProceed()">
+    Siguiente
+  </ion-button>
+  
+  <ion-button slot="end" color="success" (click)="finish()" *ngIf="currentStep === totalSteps">
+    Finalizar
+  </ion-button>
+</ion-toolbar>

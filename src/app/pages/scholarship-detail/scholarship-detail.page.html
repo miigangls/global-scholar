@@ -1,0 +1,171 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-button (click)="goBack()">
+        <ion-icon name="arrow-back"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Detalle de Beca</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="toggleFavorite()">
+        <ion-icon [name]="isFavorite ? 'heart' : 'heart-outline'" [color]="isFavorite ? 'danger' : ''"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <!-- Loading -->
+  <div *ngIf="loading" class="loading-container">
+    <ion-spinner></ion-spinner>
+  </div>
+
+  <!-- Contenido -->
+  <div *ngIf="!loading && scholarship">
+    <!-- Header con compatibilidad -->
+    <div class="scholarship-header" *ngIf="compatibility">
+      <div class="compatibility-section">
+        <div class="compatibility-circle" [class]="getCompatibilityColor()">
+          <span class="percentage">{{ compatibility.score }}%</span>
+          <span class="label">Compatible</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Información básica -->
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>{{ scholarship.name }}</ion-card-title>
+        <ion-card-subtitle>{{ scholarship.institution }}</ion-card-subtitle>
+      </ion-card-header>
+      <ion-card-content>
+        <p>{{ scholarship.description }}</p>
+        
+        <div class="info-grid">
+          <div class="info-item">
+            <ion-icon name="location"></ion-icon>
+            <span>{{ scholarship.country }}</span>
+          </div>
+        </div>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Requisitos y Compatibilidad -->
+    <ion-card *ngIf="compatibility">
+      <ion-card-header>
+        <ion-card-title>Requisitos</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list>
+          <ion-item>
+            <ion-icon 
+              [name]="getRequirementIcon(compatibility.details.educationLevel)" 
+              [color]="getRequirementColor(compatibility.details.educationLevel)"
+              slot="start">
+            </ion-icon>
+            <ion-label>
+              <h3>Nivel Educativo</h3>
+              <p>{{ compatibility.details.educationLevel ? 'Cumple' : 'No cumple' }}</p>
+            </ion-label>
+          </ion-item>
+
+          <ion-item>
+            <ion-icon 
+              [name]="getRequirementIcon(compatibility.details.gpa)" 
+              [color]="getRequirementColor(compatibility.details.gpa)"
+              slot="start">
+            </ion-icon>
+            <ion-label>
+              <h3>Promedio</h3>
+              <p>Mínimo: {{ scholarship.requirements.minGPA }}</p>
+            </ion-label>
+          </ion-item>
+
+          <ion-item>
+            <ion-icon 
+              [name]="getRequirementIcon(compatibility.details.studyArea)" 
+              [color]="getRequirementColor(compatibility.details.studyArea)"
+              slot="start">
+            </ion-icon>
+            <ion-label>
+              <h3>Área de Estudio</h3>
+              <p>{{ compatibility.details.studyArea ? 'Compatible' : 'No compatible' }}</p>
+            </ion-label>
+          </ion-item>
+
+          <ion-item>
+            <ion-icon 
+              [name]="getRequirementIcon(compatibility.details.languages)" 
+              [color]="getRequirementColor(compatibility.details.languages)"
+              slot="start">
+            </ion-icon>
+            <ion-label>
+              <h3>Idiomas</h3>
+              <p>{{ compatibility.details.languages ? 'Cumple' : 'No cumple' }}</p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Beneficios -->
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Beneficios</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list>
+          <ion-item *ngFor="let benefit of scholarship.benefits">
+            <ion-icon name="gift" slot="start" color="primary"></ion-icon>
+            <ion-label>
+              <h3>{{ benefit.description }}</h3>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Fechas importantes -->
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Fechas Importantes</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list>
+          <ion-item>
+            <ion-label>
+              <h3>Apertura de convocatoria</h3>
+              <p>{{ formatDeadline(scholarship.deadlines.applicationOpen) }}</p>
+            </ion-label>
+          </ion-item>
+          <ion-item>
+            <ion-label>
+              <h3>Fecha límite</h3>
+              <p>{{ formatDeadline(scholarship.deadlines.applicationDeadline) }}</p>
+            </ion-label>
+          </ion-item>
+          <ion-item>
+            <ion-label>
+              <h3>Notificación de resultados</h3>
+              <p>{{ formatDeadline(scholarship.deadlines.notificationDate) }}</p>
+            </ion-label>
+          </ion-item>
+          <ion-item>
+            <ion-label>
+              <h3>Inicio del programa</h3>
+              <p>{{ formatDeadline(scholarship.deadlines.programStart) }}</p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- Botón de sitio oficial -->
+    <div class="ion-padding">
+      <ion-button expand="block" (click)="openUrl(scholarship.officialUrl)">
+        <ion-icon name="globe" slot="start"></ion-icon>
+        Ver Convocatoria Oficial
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

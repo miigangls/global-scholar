@@ -1,0 +1,639 @@
+[
+  {
+    "id": "1",
+    "name": "Beca DAAD para Maestrías en Alemania",
+    "institution": "Servicio Alemán de Intercambio Académico",
+    "country": "Alemania",
+    "description": "Programa completo de becas para realizar estudios de maestría en universidades alemanas en todas las áreas del conocimiento.",
+    "requirements": {
+      "educationLevel": ["undergraduate"],
+      "minGPA": 8.5,
+      "gpaScale": "0-10",
+      "maxAge": 32,
+      "studyAreas": ["ingenieria", "ciencias", "humanidades", "negocios"],
+      "requiredLanguages": [
+        {"name": "Alemán", "level": "intermediate"},
+        {"name": "Inglés", "level": "intermediate"}
+      ]
+    },
+    "benefits": [
+      {"type": "tuition", "description": "Matrícula completa cubierta"},
+      {"type": "stipend", "description": "€850 mensuales", "amount": 850, "currency": "EUR"},
+      {"type": "insurance", "description": "Seguro médico completo"},
+      {"type": "travel", "description": "Vuelo de ida y vuelta"}
+    ],
+    "documents": [
+      "Formulario de aplicación DAAD",
+      "Carta de motivación (máximo 2 páginas)",
+      "CV académico Europass",
+      "Dos cartas de recomendación",
+      "Certificados académicos traducidos al alemán",
+      "Certificado de idioma alemán (B2)",
+      "Certificado de idioma inglés (B2)",
+      "Carta de aceptación provisional de universidad alemana"
+    ],
+    "deadlines": {
+      "applicationOpen": "2025-09-01",
+      "applicationDeadline": "2025-11-15",
+      "notificationDate": "2026-03-31",
+      "programStart": "2026-10-01"
+    },
+    "officialUrl": "https://www.daad.de/en/",
+    "tags": ["maestria", "alemania", "beca-completa", "ingenieria", "ciencias"]
+  },
+  {
+    "id": "2",
+    "name": "Chevening Scholarships UK",
+    "institution": "Gobierno del Reino Unido",
+    "country": "Reino Unido",
+    "description": "Becas del gobierno británico para líderes emergentes que deseen realizar una maestría de un año en el Reino Unido.",
+    "requirements": {
+      "educationLevel": ["undergraduate"],
+      "minGPA": 8.0,
+      "gpaScale": "0-10",
+      "maxAge": null,
+      "studyAreas": ["ingenieria", "ciencias", "humanidades", "negocios", "artes", "ciencias-sociales"],
+      "requiredLanguages": [
+        {"name": "Inglés", "level": "advanced"}
+      ]
+    },
+    "benefits": [
+      {"type": "tuition", "description": "Matrícula completa"},
+      {"type": "stipend", "description": "£1,236 mensuales", "amount": 1236, "currency": "GBP"},
+      {"type": "accommodation", "description": "Asignación para alojamiento"},
+      {"type": "travel", "description": "Vuelos ida y vuelta"}
+    ],
+    "documents": [
+      "Formulario online Chevening",
+      "Dos cartas de referencia",
+      "Ensayo de liderazgo",
+      "Plan de carrera",
+      "Certificado IELTS (mínimo 6.5)",
+      "Título universitario apostillado"
+    ],
+    "deadlines": {
+      "applicationOpen": "2025-08-06",
+      "applicationDeadline": "2025-11-05",
+      "notificationDate": "2026-06-30",
+      "programStart": "2026-09-15"
+    },
+    "officialUrl": "https://www.chevening.org/",
+    "tags": ["maestria", "reino-unido", "liderazgo", "beca-completa"]
+  },
+  {
+    "id": "3",
+    "name": "Fulbright para Doctorado en EE.UU.",
+    "institution": "Comisión Fulbright",
+    "country": "Estados Unidos",
+    "description": "Programa prestigioso para realizar estudios de doctorado completo en universidades estadounidenses.",
+    "requirements": {
+      "educationLevel": ["masters"],
+      "minGPA": 9.0,
+      "gpaScale": "0-10",
+      "maxAge": 35,
+      "studyAreas": ["ingenieria", "ciencias", "humanidades", "ciencias-sociales"],
+      "requiredLanguages": [
+        {"name": "Inglés", "level": "advanced"}
+      ]
+    },
+    "benefits": [
+      {"type": "tuition", "description": "Matrícula completa de doctorado"},
+      {"type": "stipend", "description": "$2,500 USD mensuales", "amount": 2500, "currency": "USD"},
+      {"type": "insurance", "description": "Seguro médico completo"},
+      {"type": "travel", "description": "Vuelos internacionales"},
+      {"type": "materials", "description": "Asignación para libros"}
+    ],
+    "documents": [
+      "Formulario Fulbright",
+      "Statement of Purpose",
+      "Personal Statement",
+      "Tres cartas de recomendación académica",
+      "GRE General Test (según programa)",
+      "TOEFL iBT (mínimo 100)",
+      "Transcripts oficiales",
+      "Plan de investigación doctoral"
+    ],
+    "deadlines": {
+      "applicationOpen": "2025-02-01",
+      "applicationDeadline": "2025-05-31",
+      "notificationDate": "2026-03-15",
+      "programStart": "2026-08-15"
+    },
+    "officialUrl": "https://foreign.fulbrightonline.org/",
+    "tags": ["doctorado", "eeuu", "investigacion", "prestigioso"]
+  },
+  {
+    "id": "4",
+    "name": "Becas CONACYT para Posgrado en México",
+    "institution": "Consejo Nacional de Ciencia y Tecnología",
+    "country": "México",
+    "description": "Apoyo económico para mexicanos que realicen estudios de maestría o doctorado en instituciones nacionales del padrón CONACYT.",
+    "requirements": {
+      "educationLevel": ["undergraduate", "masters"],
+      "minGPA": 8.0,
+      "gpaScale": "0-10",
+      "maxAge": null,
+      "studyAreas": ["ingenieria", "ciencias", "ciencias-sociales", "humanidades"],
+      "requiredLanguages": []
+    },
+    "benefits": [
+      {"type": "stipend", "description": "$12,000 MXN mensuales maestría", "amount": 12000, "currency": "MXN"},
+      {"type": "insurance", "description": "Seguro médico básico"},
+      {"type": "materials", "description": "Apoyo anual para materiales"}
+    ],
+    "documents": [
+      "CURP",
+      "Acta de nacimiento",
+      "Certificado de licenciatura",
+      "Carta de aceptación del programa",
+      "Protocolo de investigación",
+      "Dos cartas de recomendación"
+    ],
+    "deadlines": {
+      "applicationOpen": "2025-01-15",
+      "applicationDeadline": "2025-03-31",
+      "notificationDate": "2025-06-30",
+      "programStart": "2025-08-01"
+    },
+    "officialUrl": "https://conahcyt.mx/",
+    "tags": ["maestria", "doctorado", "mexico", "investigacion"]
+  },
+  {
+    "id": "5",
+    "name": "Erasmus Mundus Joint Masters",
+    "institution": "Unión Europea",
+    "country": "Varios países europeos",
+    "description": "Maestrías conjuntas impartidas por consorcios de al menos tres universidades europeas en múltiples países.",
+    "requirements": {
+      "educationLevel": ["undergraduate"],
+      "minGPA": 8.5,
+      "gpaScale": "0-10",
+      "maxAge": null,
+      "studyAreas": ["ingenieria", "ciencias", "humanidades", "negocios", "artes"],
+      "requiredLanguages": [
+        {"name": "Inglés", "level": "advanced"}
+      ]
+    },
+    "benefits": [
+      {"type": "tuition", "description": "Matrícula completa"},
+      {"type": "stipend", "description": "€1,400 mensuales", "amount": 1400, "currency": "EUR"},
+      {"type": "travel", "description": "Contribución para viaje"},
+      {"type": "insurance", "description": "Seguro médico"}
+    ],
+    "documents": [
+      "Formulario específico del programa",
+      "CV detallado",
+      "Carta de motivación",
+      "Dos cartas de recomendación",
+      "Certificado de inglés (TOEFL/IELTS)",
+      "Títulos académicos certificados"
+    ],
+    "deadlines": {
+      "applicationOpen": "2025-10-15",
+      "applicationDeadline": "2026-01-15",
+      "notificationDate": "2026-04-30",
+      "programStart": "2026-09-01"
+    },
+    "officialUrl": "https://www.eacea.ec.europa.eu/erasmus-plus",
+    "tags": ["maestria", "europa", "internacional", "movilidad"]
+  },
+{
+  "id": "6",
+  "name": "Beca Eiffel de Excelencia",
+  "institution": "Ministerio de Europa y Asuntos Exteriores de Francia",
+  "country": "Francia",
+  "description": "Programa para estudiantes internacionales sobresalientes que deseen estudiar maestría o doctorado en instituciones francesas.",
+  "requirements": {
+    "educationLevel": ["undergraduate", "masters"],
+    "minGPA": 9.0,
+    "gpaScale": "0-10",
+    "maxAge": 30,
+    "studyAreas": ["ingenieria", "ciencias", "humanidades", "negocios"],
+    "requiredLanguages": [{"name": "Francés", "level": "intermediate"}]
+  },
+  "benefits": [
+    {"type": "stipend", "description": "€1,181 mensuales", "amount": 1181, "currency": "EUR"},
+    {"type": "travel", "description": "Vuelo de ida y vuelta"},
+    {"type": "insurance", "description": "Cobertura de salud"}
+  ],
+  "documents": ["Formulario online", "Carta de motivación", "CV", "Certificados académicos", "Cartas de recomendación"],
+  "deadlines": {
+    "applicationOpen": "2025-10-01",
+    "applicationDeadline": "2026-01-08",
+    "notificationDate": "2026-03-31",
+    "programStart": "2026-09-01"
+  },
+  "officialUrl": "https://www.campusfrance.org/en/eiffel",
+  "tags": ["maestria", "francia", "excelencia"]
+},
+{
+  "id": "7",
+  "name": "Becas Australia Awards",
+  "institution": "Gobierno de Australia",
+  "country": "Australia",
+  "description": "Becas completas para líderes de países en desarrollo para estudiar en universidades australianas.",
+  "requirements": {
+    "educationLevel": ["undergraduate"],
+    "minGPA": 8.0,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias", "ciencias-sociales", "negocios"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula completa"},
+    {"type": "stipend", "description": "AUD $3,000 mensuales", "amount": 3000, "currency": "AUD"},
+    {"type": "travel", "description": "Vuelos internacionales"},
+    {"type": "insurance", "description": "Seguro médico OSHC"}
+  ],
+  "documents": ["Formulario online", "Certificado IELTS/TOEFL", "Títulos certificados", "Referencias"],
+  "deadlines": {
+    "applicationOpen": "2025-02-01",
+    "applicationDeadline": "2025-04-30",
+    "notificationDate": "2025-12-15",
+    "programStart": "2026-02-15"
+  },
+  "officialUrl": "https://www.dfat.gov.au/people-to-people/australia-awards",
+  "tags": ["maestria", "australia", "liderazgo"]
+},
+{
+  "id": "8",
+  "name": "Beca OEA para Estudios en América",
+  "institution": "Organización de Estados Americanos",
+  "country": "Varios países americanos",
+  "description": "Programa de becas para ciudadanos de países miembros de la OEA para realizar estudios de posgrado en América.",
+  "requirements": {
+    "educationLevel": ["undergraduate"],
+    "minGPA": 7.5,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias", "humanidades", "ciencias-sociales", "negocios"],
+    "requiredLanguages": [{"name": "Español", "level": "intermediate"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Hasta USD $30,000", "amount": 30000, "currency": "USD"},
+    {"type": "stipend", "description": "Manutención parcial"}
+  ],
+  "documents": ["Solicitud OEA", "Carta de aceptación", "Plan de estudios", "Cartas de referencia"],
+  "deadlines": {
+    "applicationOpen": "2025-08-01",
+    "applicationDeadline": "2025-10-31",
+    "notificationDate": "2026-03-01",
+    "programStart": "2026-08-01"
+  },
+  "officialUrl": "https://www.oas.org/es/becas/",
+  "tags": ["maestria", "america", "oea"]
+},
+{
+  "id": "9",
+  "name": "MEXT Scholarship Japón",
+  "institution": "Ministerio de Educación de Japón",
+  "country": "Japón",
+  "description": "Beca del gobierno japonés para estudiantes internacionales que deseen realizar estudios de maestría o doctorado en Japón.",
+  "requirements": {
+    "educationLevel": ["undergraduate", "masters"],
+    "minGPA": 8.5,
+    "gpaScale": "0-10",
+    "maxAge": 35,
+    "studyAreas": ["ingenieria", "ciencias", "humanidades", "artes"],
+    "requiredLanguages": [{"name": "Japonés", "level": "basic"}, {"name": "Inglés", "level": "intermediate"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula completa"},
+    {"type": "stipend", "description": "¥144,000 mensuales", "amount": 144000, "currency": "JPY"},
+    {"type": "travel", "description": "Vuelo de ida y vuelta"}
+  ],
+  "documents": ["Formulario MEXT", "Certificados académicos", "Plan de investigación", "Cartas de recomendación"],
+  "deadlines": {
+    "applicationOpen": "2025-04-01",
+    "applicationDeadline": "2025-06-15",
+    "notificationDate": "2025-11-30",
+    "programStart": "2026-04-01"
+  },
+  "officialUrl": "https://www.studyinjapan.go.jp/en/",
+  "tags": ["maestria", "doctorado", "japon"]
+},
+{
+  "id": "10",
+  "name": "Becas Santander Universidades",
+  "institution": "Banco Santander",
+  "country": "España",
+  "description": "Programa de movilidad internacional para realizar estancias cortas en universidades españolas.",
+  "requirements": {
+    "educationLevel": ["undergraduate", "masters"],
+    "minGPA": 7.0,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias", "humanidades", "negocios", "artes", "ciencias-sociales"],
+    "requiredLanguages": [{"name": "Español", "level": "intermediate"}]
+  },
+  "benefits": [
+    {"type": "stipend", "description": "€3,000 - €5,000", "amount": 4000, "currency": "EUR"},
+    {"type": "accommodation", "description": "Apoyo para alojamiento"}
+  ],
+  "documents": ["Formulario online", "Carta de motivación", "CV", "Carta de aceptación universidad"],
+  "deadlines": {
+    "applicationOpen": "2025-09-01",
+    "applicationDeadline": "2025-11-30",
+    "notificationDate": "2026-01-31",
+    "programStart": "2026-02-15"
+  },
+  "officialUrl": "https://www.becas-santander.com/",
+  "tags": ["movilidad", "espana", "corta-duracion"]
+}
+,
+{
+  "id": "11",
+  "name": "Beca Gates Cambridge",
+  "institution": "Universidad de Cambridge",
+  "country": "Reino Unido",
+  "description": "Una de las becas más prestigiosas del mundo para realizar posgrado en Cambridge, financiada por la Fundación Bill y Melinda Gates.",
+  "requirements": {
+    "educationLevel": ["undergraduate"],
+    "minGPA": 9.5,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias", "humanidades", "ciencias-sociales"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula completa"},
+    {"type": "stipend", "description": "£20,000 anuales", "amount": 20000, "currency": "GBP"},
+    {"type": "travel", "description": "Vuelos"},
+    {"type": "accommodation", "description": "Costo de alojamiento cubierto"}
+  ],
+  "documents": ["Formulario Gates Cambridge", "Referencias académicas", "Ensayo de liderazgo", "Certificado IELTS"],
+  "deadlines": {
+    "applicationOpen": "2025-09-01",
+    "applicationDeadline": "2025-12-05",
+    "notificationDate": "2026-03-01",
+    "programStart": "2026-10-01"
+  },
+  "officialUrl": "https://www.gatescambridge.org/",
+  "tags": ["doctorado", "maestria", "cambridge", "prestigioso"]
+},
+{
+  "id": "12",
+  "name": "Beca KAUST para Arabia Saudita",
+  "institution": "King Abdullah University of Science and Technology",
+  "country": "Arabia Saudita",
+  "description": "Beca completa para estudiar maestría o doctorado en ciencias e ingeniería en una universidad de investigación de clase mundial.",
+  "requirements": {
+    "educationLevel": ["undergraduate", "masters"],
+    "minGPA": 8.0,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula 100% cubierta"},
+    {"type": "stipend", "description": "SAR 20,000-30,000 anuales", "amount": 25000, "currency": "SAR"},
+    {"type": "accommodation", "description": "Vivienda gratuita en campus"},
+    {"type": "insurance", "description": "Seguro médico y dental"},
+    {"type": "travel", "description": "Vuelos anuales"}
+  ],
+  "documents": ["Aplicación online", "GRE (recomendado)", "TOEFL/IELTS", "Cartas de recomendación", "Statement of Purpose"],
+  "deadlines": {
+    "applicationOpen": "2025-09-01",
+    "applicationDeadline": "2026-01-15",
+    "notificationDate": "2026-04-30",
+    "programStart": "2026-08-15"
+  },
+  "officialUrl": "https://www.kaust.edu.sa/",
+  "tags": ["maestria", "doctorado", "arabia-saudita", "ciencias"]
+},
+{
+  "id": "13",
+  "name": "Beca Schwarzman Scholars",
+  "institution": "Universidad Tsinghua, Beijing",
+  "country": "China",
+  "description": "Programa de maestría de un año en Asuntos Globales diseñado para preparar a futuros líderes mundiales.",
+  "requirements": {
+    "educationLevel": ["undergraduate"],
+    "minGPA": 9.0,
+    "gpaScale": "0-10",
+    "maxAge": 28,
+    "studyAreas": ["ciencias-sociales", "negocios", "humanidades"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula completa"},
+    {"type": "stipend", "description": "USD $4,000 mensuales", "amount": 4000, "currency": "USD"},
+    {"type": "accommodation", "description": "Alojamiento en campus"},
+    {"type": "travel", "description": "Dos viajes de ida y vuelta"}
+  ],
+  "documents": ["Aplicación online", "Ensayos", "Video de presentación", "Tres referencias", "Transcripts"],
+  "deadlines": {
+    "applicationOpen": "2025-04-01",
+    "applicationDeadline": "2025-09-21",
+    "notificationDate": "2025-12-15",
+    "programStart": "2026-08-01"
+  },
+  "officialUrl": "https://www.schwarzmanscholars.org/",
+  "tags": ["maestria", "china", "liderazgo", "prestigioso"]
+},
+{
+  "id": "14",
+  "name": "Beca del Gobierno de Canadá - Vanier CGS",
+  "institution": "Gobierno de Canadá",
+  "country": "Canadá",
+  "description": "Beca doctoral de alto prestigio que reconoce la excelencia académica de estudiantes de doctorado.",
+  "requirements": {
+    "educationLevel": ["masters"],
+    "minGPA": 9.5,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias", "ciencias-sociales", "humanidades"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "stipend", "description": "CAD $50,000 anuales por 3 años", "amount": 50000, "currency": "CAD"}
+  ],
+  "documents": ["Nominación institucional", "Propuesta de investigación", "Referencias", "Transcripts"],
+  "deadlines": {
+    "applicationOpen": "2025-07-01",
+    "applicationDeadline": "2025-11-01",
+    "notificationDate": "2026-04-15",
+    "programStart": "2026-09-01"
+  },
+  "officialUrl": "https://vanier.gc.ca/",
+  "tags": ["doctorado", "canada", "investigacion"]
+},
+{
+  "id": "15",
+  "name": "Rhodes Scholarship Oxford",
+  "institution": "Universidad de Oxford",
+  "country": "Reino Unido",
+  "description": "La beca internacional más antigua y prestigiosa del mundo para estudiar en Oxford.",
+  "requirements": {
+    "educationLevel": ["undergraduate"],
+    "minGPA": 9.5,
+    "gpaScale": "0-10",
+    "maxAge": 24,
+    "studyAreas": ["ingenieria", "ciencias", "humanidades", "ciencias-sociales", "negocios", "artes"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula completa"},
+    {"type": "stipend", "description": "£18,180 anuales", "amount": 18180, "currency": "GBP"},
+    {"type": "travel", "description": "Dos pasajes aéreos anuales"}
+  ],
+  "documents": ["Aplicación online detallada", "Ensayo personal", "Referencias", "Certificado de inglés"],
+  "deadlines": {
+    "applicationOpen": "2025-06-01",
+    "applicationDeadline": "2025-10-01",
+    "notificationDate": "2025-12-15",
+    "programStart": "2026-10-01"
+  },
+  "officialUrl": "https://www.rhodeshouse.ox.ac.uk/",
+  "tags": ["maestria", "oxford", "prestigioso", "liderazgo"]
+},
+{
+  "id": "16",
+  "name": "Beca KAIST Corea del Sur",
+  "institution": "Korea Advanced Institute of Science and Technology",
+  "country": "Corea del Sur",
+  "description": "Beca completa para estudios de maestría y doctorado en ciencia y tecnología en una de las mejores universidades de Asia.",
+  "requirements": {
+    "educationLevel": ["undergraduate", "masters"],
+    "minGPA": 8.5,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula completa"},
+    {"type": "stipend", "description": "KRW 350,000 mensuales", "amount": 350000, "currency": "KRW"},
+    {"type": "accommodation", "description": "Dormitorio en campus"},
+    {"type": "insurance", "description": "Seguro nacional de salud"}
+  ],
+  "documents": ["Aplicación KAIST", "TOEFL/IELTS", "GRE (opcional)", "Referencias", "Statement of Purpose"],
+  "deadlines": {
+    "applicationOpen": "2025-09-01",
+    "applicationDeadline": "2025-11-30",
+    "notificationDate": "2026-02-28",
+    "programStart": "2026-03-01"
+  },
+  "officialUrl": "https://www.kaist.ac.kr/",
+  "tags": ["maestria", "doctorado", "corea", "tecnologia"]
+},
+{
+  "id": "17",
+  "name": "Beca TWAS para Países en Desarrollo",
+  "institution": "Academia Mundial de Ciencias",
+  "country": "Varios países",
+  "description": "Programa de doctorado para científicos de países en desarrollo para realizar investigación en instituciones de excelencia.",
+  "requirements": {
+    "educationLevel": ["masters"],
+    "minGPA": 8.0,
+    "gpaScale": "0-10",
+    "maxAge": 35,
+    "studyAreas": ["ingenieria", "ciencias", "ciencias-salud"],
+    "requiredLanguages": [{"name": "Inglés", "level": "intermediate"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula cubierta"},
+    {"type": "stipend", "description": "Manutención según país anfitrión"},
+    {"type": "travel", "description": "Pasajes aéreos"}
+  ],
+  "documents": ["Formulario TWAS", "Plan de investigación", "Cartas de referencia", "Certificados académicos"],
+  "deadlines": {
+    "applicationOpen": "2025-08-01",
+    "applicationDeadline": "2025-10-31",
+    "notificationDate": "2026-03-31",
+    "programStart": "2026-09-01"
+  },
+  "officialUrl": "https://twas.org/",
+  "tags": ["doctorado", "investigacion", "desarrollo"]
+},
+{
+  "id": "18",
+  "name": "Beca ETH Zurich Excellence",
+  "institution": "ETH Zurich",
+  "country": "Suiza",
+  "description": "Becas de excelencia para estudiantes sobresalientes que deseen realizar maestría en una de las mejores universidades técnicas del mundo.",
+  "requirements": {
+    "educationLevel": ["undergraduate"],
+    "minGPA": 9.0,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Exención de matrícula"},
+    {"type": "stipend", "description": "CHF 12,000 semestrales", "amount": 12000, "currency": "CHF"}
+  ],
+  "documents": ["Aplicación ETH", "Cartas de recomendación", "Motivación", "Certificados académicos"],
+  "deadlines": {
+    "applicationOpen": "2025-10-01",
+    "applicationDeadline": "2025-12-15",
+    "notificationDate": "2026-03-31",
+    "programStart": "2026-09-01"
+  },
+  "officialUrl": "https://ethz.ch/",
+  "tags": ["maestria", "suiza", "ingenieria", "excelencia"]
+},
+{
+  "id": "19",
+  "name": "Beca Hubert H. Humphrey",
+  "institution": "Departamento de Estado de EE.UU.",
+  "country": "Estados Unidos",
+  "description": "Programa de un año de desarrollo profesional para líderes de mediana carrera de países designados.",
+  "requirements": {
+    "educationLevel": ["undergraduate"],
+    "minGPA": 7.5,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ciencias-sociales", "negocios", "humanidades", "ciencias-salud"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula cubierta"},
+    {"type": "stipend", "description": "Manutención mensual"},
+    {"type": "travel", "description": "Vuelos internacionales"},
+    {"type": "insurance", "description": "Seguro médico"}
+  ],
+  "documents": ["Aplicación online", "TOEFL", "Referencias", "Ensayos", "Evidencia de experiencia profesional"],
+  "deadlines": {
+    "applicationOpen": "2025-06-01",
+    "applicationDeadline": "2025-10-01",
+    "notificationDate": "2026-05-01",
+    "programStart": "2026-08-15"
+  },
+  "officialUrl": "https://www.humphreyfellowship.org/",
+  "tags": ["profesional", "eeuu", "liderazgo"]
+},
+{
+  "id": "20",
+  "name": "Beca Swedish Institute para Profesionales Globales",
+  "institution": "Instituto Sueco",
+  "country": "Suecia",
+  "description": "Programa de maestría para desarrollar futuros líderes globales con enfoque en sostenibilidad e innovación.",
+  "requirements": {
+    "educationLevel": ["undergraduate"],
+    "minGPA": 8.0,
+    "gpaScale": "0-10",
+    "maxAge": null,
+    "studyAreas": ["ingenieria", "ciencias", "ciencias-sociales", "negocios"],
+    "requiredLanguages": [{"name": "Inglés", "level": "advanced"}]
+  },
+  "benefits": [
+    {"type": "tuition", "description": "Matrícula completa"},
+    {"type": "stipend", "description": "SEK 10,000 mensuales", "amount": 10000, "currency": "SEK"},
+    {"type": "travel", "description": "Subsidio de viaje"},
+    {"type": "insurance", "description": "Seguro médico"}
+  ],
+  "documents": ["Aplicación SI", "CV", "Carta de motivación", "Referencias", "Certificado de inglés"],
+  "deadlines": {
+    "applicationOpen": "2025-10-10",
+    "applicationDeadline": "2026-02-20",
+    "notificationDate": "2026-04-22",
+    "programStart": "2026-08-30"
+  },
+  "officialUrl": "https://si.se/en/apply/scholarships/",
+  "tags": ["maestria", "suecia", "sostenibilidad"]
+}
+]

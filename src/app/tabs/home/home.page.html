@@ -1,0 +1,76 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>GlobalScholar</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <!-- Loading -->
+  <div *ngIf="loading" class="loading-container">
+    <ion-spinner></ion-spinner>
+    <p>Cargando becas...</p>
+  </div>
+
+  <!-- Contenido principal -->
+  <div *ngIf="!loading">
+    <!-- Saludo -->
+    <div class="welcome-section" *ngIf="profile">
+      <h1>¡Hola, {{ profile.personalInfo.fullName.split(' ')[0] }}! 👋</h1>
+      <p class="subtitle">Encontramos {{ recommendedScholarships.length }} becas compatibles</p>
+    </div>
+
+    <!-- Becas Recomendadas -->
+    <div *ngIf="recommendedScholarships.length > 0">
+      <h2 class="section-title">Becas Recomendadas</h2>
+      
+      <ion-card 
+        *ngFor="let item of recommendedScholarships" 
+        (click)="viewScholarship(item.scholarship.id)"
+        button="true"
+        class="scholarship-card">
+        
+        <ion-card-header>
+          <div class="card-header-content">
+            <ion-card-title>{{ item.scholarship.name }}</ion-card-title>
+            <ion-badge [color]="item.color" class="compatibility-badge">
+              {{ item.compatibility }}%
+            </ion-badge>
+          </div>
+          <ion-card-subtitle>
+            {{ item.scholarship.institution }}
+          </ion-card-subtitle>
+        </ion-card-header>
+
+        <ion-card-content>
+          <div class="card-info">
+            <div class="info-item">
+              <ion-icon name="location-outline"></ion-icon>
+              <span>{{ item.scholarship.country }}</span>
+            </div>
+            <div class="info-item">
+              <ion-icon name="calendar-outline"></ion-icon>
+              <span>Cierre: {{ formatDeadline(item.scholarship.deadlines.applicationDeadline) }}</span>
+            </div>
+          </div>
+        </ion-card-content>
+      </ion-card>
+    </div>
+
+    <!-- Sin becas compatibles -->
+    <div *ngIf="recommendedScholarships.length === 0 && profile" class="no-results">
+      <ion-icon name="search-outline" class="no-results-icon"></ion-icon>
+      <h3>No encontramos becas con alta compatibilidad</h3>
+      <p>Intenta actualizar tu perfil o revisa todas las becas en la pestaña de Búsqueda.</p>
+    </div>
+
+    <!-- Sin perfil -->
+    <div *ngIf="!profile" class="no-profile">
+      <ion-card color="warning">
+        <ion-card-content>
+          <h3>⚠️ No tienes perfil creado</h3>
+          <p>Crea tu perfil para ver becas personalizadas.</p>
+        </ion-card-content>
+      </ion-card>
+    </div>
+  </div>
+</ion-content>

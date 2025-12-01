@@ -1,0 +1,102 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Buscar Becas</ion-title>
+  </ion-toolbar>
+  
+  <!-- Barra de búsqueda -->
+  <ion-toolbar>
+    <ion-searchbar 
+      [(ngModel)]="searchTerm"
+      (ionInput)="onSearchChange($event)"
+      placeholder="Buscar por nombre, institución..."
+      animated="true">
+    </ion-searchbar>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <!-- Loading -->
+  <div *ngIf="loading" class="loading-container">
+    <ion-spinner></ion-spinner>
+    <p>Cargando becas...</p>
+  </div>
+
+  <!-- Filtros y Resultados -->
+  <div *ngIf="!loading">
+    <!-- Filtros -->
+    <div class="filters-section">
+      <ion-item>
+        <ion-label>País</ion-label>
+        <ion-select 
+          [(ngModel)]="selectedCountry" 
+          (ionChange)="onCountryChange($event)"
+          interface="popover">
+          <ion-select-option value="all">Todos los países</ion-select-option>
+          <ion-select-option *ngFor="let country of countries" [value]="country">
+            {{ country }}
+          </ion-select-option>
+        </ion-select>
+      </ion-item>
+      
+      <!-- Resultados count -->
+      <div class="results-info">
+        <p>{{ filteredScholarships.length }} becas encontradas</p>
+        <ion-button 
+          *ngIf="searchTerm || selectedCountry !== 'all'" 
+          fill="clear" 
+          size="small" 
+          (click)="clearFilters()">
+          Limpiar filtros
+        </ion-button>
+      </div>
+    </div>
+
+    <!-- Lista de becas -->
+    <div class="scholarships-list">
+      <ion-card 
+        *ngFor="let item of filteredScholarships"
+        (click)="viewScholarship(item.scholarship.id)"
+        button="true"
+        class="scholarship-card">
+        
+        <ion-card-header>
+          <div class="card-header-content">
+            <ion-card-title>{{ item.scholarship.name }}</ion-card-title>
+            <ion-badge 
+              *ngIf="profile" 
+              [color]="item.color" 
+              class="compatibility-badge">
+              {{ item.compatibility }}%
+            </ion-badge>
+          </div>
+          <ion-card-subtitle>
+            {{ item.scholarship.institution }}
+          </ion-card-subtitle>
+        </ion-card-header>
+
+        <ion-card-content>
+          <p class="description">{{ item.scholarship.description }}</p>
+          
+          <div class="card-info">
+            <div class="info-item">
+              <ion-icon name="location-outline"></ion-icon>
+              <span>{{ item.scholarship.country }}</span>
+            </div>
+            <div class="info-item">
+              <ion-icon name="calendar-outline"></ion-icon>
+              <span>Cierre: {{ formatDeadline(item.scholarship.deadlines.applicationDeadline) }}</span>
+            </div>
+          </div>
+        </ion-card-content>
+      </ion-card>
+
+      <!-- Sin resultados -->
+      <div *ngIf="filteredScholarships.length === 0" class="no-results">
+        <ion-icon name="search-outline" class="no-results-icon"></ion-icon>
+        <h3>No se encontraron becas</h3>
+        <p>Intenta con otros términos de búsqueda o filtros.</p>
+        <ion-button (click)="clearFilters()">Limpiar filtros</ion-button>
+      </div>
+    </div>
+  </div>
+</ion-content>
